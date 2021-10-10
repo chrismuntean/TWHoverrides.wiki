@@ -1,0 +1,28 @@
+* Welcome!
+*** This repo has all of the CSS/ HTML code that I have created to be able to create the things we wanted in our Troop's page.
+
+First to create a section that takes up the entire screen like a banner image, or slideshow, or a footer TWH had some weird CSS already in place preventing that from happening. To override those you have to do two things.
+
+1. Override the simple margins by putting this CSS in your section while your editing the code inside <style>
+#+BEGIN_QUOTE
+/*TWH CSS overrides*/
+.new-row {margin: 0;}
+/*.page-title {display: none;} //<- optional (removes page title)*/
+.new-row text-center with-border {display: none;}
+
+.container-fluid {
+    padding-right: 0;
+    padding-left: 0;
+}
+
+.h1, .h2, .h3, h1, h2, h3 {
+/* margin-top already 20 px */
+    margin-bottom: 20px;
+}
+
+.row {
+    margin-right: 0;
+    margin-left: 0;
+}
+/*TWH CSS overrides ^^*/
+#+END_QUOTE
