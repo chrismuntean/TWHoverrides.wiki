@@ -1,4 +1,4 @@
 * Welcome!
 *** This repo has all of the overrides that I have found to create the most seamless site inside of the Troop Web Host hosting service.
 
-You can check out the repl of the fullscrnsection [[https://replit.com/@ChrisMuntean/fullscrnsection?v=1][here]]
+* You can check out the repl of the fullscrnsection [[https://replit.com/@ChrisMuntean/fullscrnsection?v=1][here]]
