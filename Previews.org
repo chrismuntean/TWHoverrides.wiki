@@ -2,4 +2,4 @@
 
 1. To run the [[https://github.com/chrismuntean/TWHoverrides/blob/main/fullscrnsection][fullscrnsection]] code outside your site you can do that in repl [[https://replit.com/@ChrisMuntean/fullscrnsection?v=1][here]]
 
-2. To try out the CSS interface upgrades you can run that in repl with a test page 
+2. To try out the CSS interface upgrades you can run that in repl with a test page [[https://replit.com/@Webmasters677/Main-CSS?v=1][here]]
