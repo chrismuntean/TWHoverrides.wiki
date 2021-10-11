@@ -1,3 +1,5 @@
 *** To try out my overrides before implementing them into your own site you can see the [[https://replit.com/@ChrisMuntean][repls]] linked below for a preview.
 
 1. To run the [[https://github.com/chrismuntean/TWHoverrides/blob/main/fullscrnsection][fullscrnsection]] code outside your site you can do that in repl [[https://replit.com/@ChrisMuntean/fullscrnsection?v=1][here]]
+
+2. To try out the CSS interface upgrades you can run that in repl with a test page 
